@@ -1,0 +1,20 @@
+Package: Friedman
+Type: Package
+Title: Learn the structure of an R package
+Version: 0.0.0.9000
+Authors@R: c(
+    person(
+      "David", "Vidal",
+      email = "davidfer.vidal@gmail.com",
+      role = c("aut", "cre")
+    )
+  )
+Description: This package is made to learn about creating and using packages, practicing
+  machine-readable metadata, and drafting a coherent package proposal for my final project. 
+License: What license is it under?
+Depends: R (>= 3.1.2)
+Imports: ggplot2, dplyr
+Encoding: UTF-8
+LazyData: true
+URL: https://github.com/Mufsvidal/Friedman
+Suggests: 
